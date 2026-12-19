@@ -81,10 +81,3 @@ The simulator provides a simple interface where users can enter numbers and expl
 
 Through this project, I have tried to demonstrate the working process of binary multiplication in a simple and interactive way. It helped me understand the relationship between binary arithmetic, partial products, adders, and logic gates. I hope this simulator will also help other students understand the basic concepts of binary multiplication more easily.
 
----
-
-**Project Title:** Advanced Binary Multiplier: An Interactive Binary Multiplication Simulator
-
-**Course:** CSE211
-
-**Project Type:** Software-Based Computer Architecture Project
